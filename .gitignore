@@ -1,0 +1,13 @@
+# Python environment tracking
+__pycache__/
+*.pyc
+venv/
+.env
+
+# System files
+.DS_Store
+
+# Frontend dependencies
+node_modules/
+build/
+dist/
